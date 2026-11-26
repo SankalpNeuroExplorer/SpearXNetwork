@@ -1,0 +1,13 @@
+
+{
+  "name": "spear-x-network",
+  "version": "1.0.0",
+  "description": "Spear X Network",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
